@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Transcript"
+  short_description: "Generate transcripts from YouTube URLs"
+  default_prompt: "Use $youtube-transcript to generate a transcript for this YouTube URL."
