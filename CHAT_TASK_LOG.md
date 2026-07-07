@@ -100,4 +100,6 @@ This file records the tasks completed in this chat, in order.
 - The remote `origin` was set to `git@github.com:shravank121/codex-demo.git`.
 - HTTPS push was attempted first, but Git could not prompt for GitHub credentials in this environment.
 - SSH push was attempted next, but GitHub rejected the configured SSH identity with `Permission denied (publickey)`.
-- Result: The repository is initialized and committed locally, but the remote push is blocked until GitHub authentication or repository access is configured.
+- After GitHub CLI login was completed, `gh repo create shravank121/codex-demo --public --source=. --remote=origin --push` created the GitHub repository.
+- The command could not add `origin` because it already existed locally, so `git push -u origin main` was run afterward.
+- Result: The repository was created at `https://github.com/shravank121/codex-demo` and the local `main` branch was pushed successfully.
